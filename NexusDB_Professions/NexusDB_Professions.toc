@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: |cff80d4ffNexusDB|r [Forever] Professions
+## Notes: Shared game data for WoW Forever addons by Andreas Wagner
+## Author: Andreaswagner-ux
+## Version: 0.1.0
+## Dependencies: NexusDB
+## LoadOnDemand: 1
+## X-License: GPL-3.0-or-later
+## X-Website: https://github.com/AndreasWagner-ux/NexusDB
+
+Recipes.lua
+People.lua
+Register.lua

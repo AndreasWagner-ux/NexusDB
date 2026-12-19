@@ -1,0 +1,3 @@
+-- NexusDB [Forever] - hands the data of this part over to the database.
+local ADDON, ns = ...
+NexusDB_AW_API.Register("Classes", ns)
