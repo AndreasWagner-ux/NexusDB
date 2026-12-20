@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: |cff80d4ffNexusDB|r [Forever] Vendors
+## Notes: Shared game data for WoW Forever addons by Andreas Wagner
+## Author: Andreaswagner-ux
+## Category: Nexus - Addons for work and play
+## IconTexture: Interface\Icons\INV_Misc_Gem_Diamond_02
+## Group: NexusDB
+## Version: 0.1.1
+## Dependencies: NexusDB
+## LoadOnDemand: 1
+## X-License: GPL-3.0-or-later
+## X-Website: https://github.com/AndreasWagner-ux/NexusDB
+
+Vendors.lua
+Stations.lua
+Register.lua

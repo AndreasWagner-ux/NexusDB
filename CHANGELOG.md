@@ -1,5 +1,25 @@
 # Changelog
 
+## Version 0.1.1
+
+A new folder (`NexusDB_Vendors`): restart the game once, a /reload is not enough.
+
+### English
+
+- **Vendors:** 1,103 vendors with what they sell, prices, limited stock and who repairs, game version 1.60.1.71346.
+- **Anvils, forges and cooking fires** on both continents.
+- **The shared memory knows more:** vendors you opened and their prices, places where you crafted, and the skill colours of your recipes, for all your characters. A price with a reputation discount does not replace a full one.
+- What you see at trainers goes straight into the recipes.
+- The folders are together under one heading in the addon list, with an icon.
+
+### Deutsch
+
+- **Händler:** 1.103 Händler mit ihren Waren, Preisen, begrenzten Waren und wer repariert, Spielversion 1.60.1.71346.
+- **Ambosse, Schmieden und Kochfeuer** auf beiden Kontinenten.
+- **Das gemeinsame Gedächtnis kann mehr:** Händler, die du geöffnet hast, und ihre Preise, Orte, an denen du hergestellt hast, und die Skill-Farben deiner Rezepte, für alle deine Charaktere. Ein Preis mit Ruf-Rabatt ersetzt keinen vollen Preis.
+- Was du bei Lehrern siehst, kommt gleich in die Rezepte.
+- Die Ordner stehen in der Addon-Liste zusammen unter einer Überschrift, mit Icon.
+
 ## Version 0.1.0
 
 ### English

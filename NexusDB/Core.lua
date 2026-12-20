@@ -7,7 +7,7 @@
 
 local ADDON, ns = ...
 
-local DB = { VERSION = 1 } -- goes up when a function changes; an addon checks it at login
+local DB = { VERSION = 2 } -- goes up when a function changes; an addon checks it at login
 local DATE, GAME = "2026-12-19", "1.60.1.71542" -- of the data: day, and the game version it comes from
 NexusDB_AW_API = DB
 ns.DB = DB
@@ -20,7 +20,7 @@ function DB.Register(name, data) parts[name] = data end
 
 local load = (C_AddOns and C_AddOns.LoadAddOn) or LoadAddOn
 
--- "Professions", "Classes"; true when the part is there
+-- "Professions", "Vendors", "Classes"; true when the part is there
 function DB.Load(name)
     if parts[name] then return true end
     local ok, done, why = pcall(load, "NexusDB_" .. name)
@@ -46,10 +46,11 @@ function ns.Side() return UnitFactionGroup("player") == "Horde" and "H" or "A" e
 function ns.ClientBuild() return tonumber((select(2, GetBuildInfo()))) or 0 end
 function ns.DataBuild(name) return tonumber((ns.Part(name).build or ""):match("(%d+)$")) or 0 end
 
--- { version, date = "2026-12-19" and game of the data, trainers = how many you visited, last = time of the last visit }
+-- { version, date = "2026-12-19" and game of the data, trainers, vendors = how many you visited, last = time of the last visit to a trainer }
 function DB.Info()
     local get = (C_AddOns and C_AddOns.GetAddOnMetadata) or GetAddOnMetadata
-    local i = { version = get and get(ADDON, "Version") or "?", date = DATE, game = GAME, trainers = 0 }
+    local i = { version = get and get(ADDON, "Version") or "?", date = DATE, game = GAME, trainers = 0, vendors = 0 }
+    for _ in pairs(ns.Memory().vendors or {}) do i.vendors = i.vendors + 1 end
     for _, t in pairs(ns.Memory().trainers) do
         i.trainers = i.trainers + 1
         if t.time and t.time > (i.last or 0) then i.last = t.time end
@@ -58,13 +59,14 @@ function DB.Info()
 end
 
 ------------------------------------------------------------
--- Tell the addons when something new was seen
+-- Tell the addons when something new was seen: func(what), what = "trainer", "vendor", "station", "color"
 ------------------------------------------------------------
 local listeners = {}
 function DB.OnChange(func) listeners[#listeners + 1] = func end
-function ns.Changed()
+function ns.Changed(what)
+    if what == "trainer" or what == "color" then ns.ApplySeen() end
     for _, f in ipairs(listeners) do
-        local ok, err = pcall(f)
+        local ok, err = pcall(f, what)
         if not ok then geterrorhandler()(err) end
     end
 end

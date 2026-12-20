@@ -2,7 +2,9 @@
 ## Title: |cff80d4ffNexusDB|r [Forever]
 ## Notes: Shared game data for WoW Forever addons by Andreas Wagner
 ## Author: Andreaswagner-ux
-## Version: 0.1.0
+## Category: Nexus - Addons for work and play
+## IconTexture: Interface\Icons\INV_Misc_Gem_Diamond_02
+## Version: 0.1.1
 ## SavedVariables: NexusDB_AW_Saved
 ## X-License: GPL-3.0-or-later
 ## X-Website: https://github.com/AndreasWagner-ux/NexusDB
@@ -10,4 +12,5 @@
 Core.lua
 Memory.lua
 Professions.lua
+Vendors.lua
 Classes.lua

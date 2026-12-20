@@ -15,8 +15,42 @@ local function Data()
             for id, r in pairs(p.recipes) do bySpell[id] = { r[26], r[27], p.key } end
             for _, r in ipairs(p.ranks) do bySpell[r[1]] = { r[6], r[7], p.key, true } end
         end
+        ns.ApplySeen()
     end
     return P
+end
+
+-- What you saw goes into the recipes: the skill a trainer asked for, and where the colours change.
+-- Orange starts at the learn skill, and no colour starts before the one ahead of it.
+function ns.ApplySeen()
+    if not byKey then return end -- nobody asked for the recipes yet
+    local M, build = ns.Memory(), ns.DataBuild("Professions")
+    local function Recipe(id)
+        local e = bySpell[id]
+        return e and not e[4] and byKey[e[3]].recipes[id]
+    end
+    local function Order(r)
+        for i = 6, 8 do if r[i] and r[i - 1] and r[i] < r[i - 1] then r[i] = r[i - 1] end end
+    end
+    for id in pairs(M.spells) do
+        local r = Recipe(id)
+        local s = r and ns.Seen(id, build, r[29])
+        if s and s.skill and s.skill > 0 then
+            r[9] = s.skill
+            if not r[5] or r[5] > s.skill then r[5] = s.skill end
+            Order(r)
+        end
+    end
+    for id, c in pairs(M.colors) do
+        local r = Recipe(id)
+        if r and r[6] and r[7] and r[8] then
+            for i, t in pairs({ [6] = "y", [7] = "g", [8] = "gr" }) do
+                if c[t .. "Lo"] and r[i] < c[t .. "Lo"] then r[i] = c[t .. "Lo"] end
+                if c[t .. "Hi"] and r[i] > c[t .. "Hi"] then r[i] = c[t .. "Hi"] end
+            end
+            Order(r)
+        end
+    end
 end
 
 -- { { key, line = skill line, name = English, de = German, second, gather }, ... }
@@ -28,13 +62,13 @@ function DB.Professions()
     return out
 end
 
--- { { id, skill, cost, max = new highest skill, level }, ... }
+-- { { id, skill, cost, max = new highest skill, level, name = English ("Journeyman") }, ... }
 function DB.ProfessionRanks(key)
     Data()
     local out = {}
     for i, r in ipairs(byKey and byKey[key] and byKey[key].ranks or {}) do
         local s = ns.Seen(r[1])
-        out[i] = { id = r[1], skill = r[2], cost = s and s.cost or r[3], max = r[4], level = s and s.level or r[5] }
+        out[i] = { id = r[1], skill = r[2], cost = s and s.cost or r[3], max = r[4], level = s and s.level or r[5], name = r[8] }
     end
     return out
 end
@@ -86,3 +120,55 @@ function DB.Trainer(npc)
     if m and m.map and m.x then return { npc = npc, map = m.map, x = m.x, y = m.y, name = name } end
     if t then return { npc = npc, map = t[1], x = t[2], y = t[3], name = name } end
 end
+
+------------------------------------------------------------
+-- Whole tables, for addons that show everything. They belong to the database: only read them.
+------------------------------------------------------------
+-- { [spell] = recipe }, the fields are explained in NexusDB_Professions/Recipes.lua; nil = no such profession
+function DB.Recipes(key)
+    Data()
+    return byKey and byKey[key] and byKey[key].recipes
+end
+
+-- what you saw of a recipe, a rank or a class spell at trainers: { skill, level, cost } or nil
+function DB.SeenSpell(id)
+    Data()
+    local e = bySpell and bySpell[id]
+    local r = e and not e[4] and byKey[e[3]].recipes[id]
+    return ns.Seen(id, r and ns.DataBuild("Professions"), r and r[29])
+end
+
+-- who teaches a team of recipes (fields 26 and 27): { npcId, ... }, negative = not seen teaching it in Forever yet
+function DB.Team(n) return (Data().teams or {})[n or 0] or {} end
+
+-- { { npcId, trains up to skill (0 = unknown) }, ... }
+function DB.ProfessionTrainers(key)
+    Data()
+    return byKey and byKey[key] and byKey[key].trainers or {}
+end
+
+-- { [English rank name] = { npcId, ... } }, both sides
+function DB.RankTeachers(key)
+    local out = {}
+    Data()
+    for _, r in ipairs(byKey and byKey[key] and byKey[key].ranks or {}) do
+        local ids, have = {}, {}
+        for i = 6, 7 do
+            for _, n in ipairs(DB.Team(r[i])) do
+                n = math.abs(n)
+                if not have[n] then have[n] = true; ids[#ids + 1] = n end
+            end
+        end
+        out[r[8]] = ids
+    end
+    return out
+end
+
+-- { [npcId] = { map, x, y, side, name, seen in Forever, zone, German name } }
+function DB.Trainers() return Data().trainers or {} end
+-- who sells recipes: { [npcId] = { name, map, x, y, side, seen in Forever, zone } }
+function DB.Sellers() return Data().sellers or {} end
+-- who drops recipes: { [npcId] = { name, continent, world x, world y, min level, max level } }
+function DB.Creatures() return Data().creatures or {} end
+-- game version of a part's data
+function DB.Build(name) return ns.Part(name).build or "?" end
