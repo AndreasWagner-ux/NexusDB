@@ -7,8 +7,8 @@
 
 local ADDON, ns = ...
 
-local DB = { VERSION = 2 } -- goes up when a function changes; an addon checks it at login
-local DATE, GAME = "2026-12-19", "1.60.1.71542" -- of the data: day, and the game version it comes from
+local DB = { VERSION = 3 } -- goes up when a function changes; an addon checks it at login
+local DATE, GAME = "2026-12-21", "1.60.1.71542" -- of the data: day, and the game version it comes from
 NexusDB_AW_API = DB
 ns.DB = DB
 
@@ -20,7 +20,7 @@ function DB.Register(name, data) parts[name] = data end
 
 local load = (C_AddOns and C_AddOns.LoadAddOn) or LoadAddOn
 
--- "Professions", "Vendors", "Classes"; true when the part is there
+-- "Professions", "Vendors", "Classes", "Items"; true when the part is there
 function DB.Load(name)
     if parts[name] then return true end
     local ok, done, why = pcall(load, "NexusDB_" .. name)

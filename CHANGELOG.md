@@ -1,5 +1,19 @@
 # Changelog
 
+## Version 0.1.2
+
+A new folder (`NexusDB_Items`): restart the game once, a /reload is not enough.
+
+### English
+
+- **Items:** food, armor kits, stat elixirs and scrolls, sharpening and weight stones, ammo, bandages, healing and mana potions, and the colour of the liquid in potion icons. Data from ForeverDB.net, game version 1.60.1.70959.
+- **Class quests:** 49 quests that send you to the start of a class quest chain (for example Call of Fire, which sends a dwarf shaman to Bruegs Kindleborn), for all classes. You can skip them; while you have one, the way to the next step is known.
+
+### Deutsch
+
+- **Gegenstände:** Essen, Rüstungssets, Werte-Elixiere und Rollen, Wetz- und Gewichtssteine, Munition, Verbände, Heil- und Manatränke und die Farbe der Flüssigkeit in Trank-Icons. Daten von ForeverDB.net, Spielversion 1.60.1.70959.
+- **Klassenquests:** 49 Quests, die dich zum Anfang einer Klassenquest-Reihe schicken (zum Beispiel Ruf des Feuers, das Zwergen-Schamanen zu Bruegs Kindleborn schickt), für alle Klassen. Man kann sie überspringen; wer eine davon hat, für den ist der Weg zum nächsten Schritt bekannt.
+
 ## Version 0.1.1
 
 A new folder (`NexusDB_Vendors`): restart the game once, a /reload is not enough.
