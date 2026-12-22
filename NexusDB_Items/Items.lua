@@ -1,12 +1,12 @@
 -- NexusDB [Forever] - consumables: food, armor kits, stat elixirs and scrolls, sharpening and
 -- weight stones, ammo, bandages, healing and mana potions.
--- Data from ForeverDB.net (https://foreverdb.net), game build 1.60.1.70959.
+-- Data from ForeverDB.net (https://foreverdb.net), game build 1.60.1.71542.
 -- Bandages and potions: Classic values, the same in Forever.
 -- License: GPL-3.0-or-later
 
 local ADDON, ns = ...
 
-ns.build = "1.60.1.70959"
+ns.build = "1.60.1.71542"
 
 -- itemId = { kind, lvl = required level, ilvl = item level, ... }
 --   food:   score = 1 to 3, how good the Well Fed buff is for a hunter
@@ -21,6 +21,7 @@ ns.items = {
     [20516] = { kind = "food", lvl = 0, ilvl = 55, score = 2 }, -- Bobbing Apple
     [11584] = { kind = "food", lvl = 0, ilvl = 5, score = 2 }, -- Cactus Apple Surprise
     [21254] = { kind = "food", lvl = 0, ilvl = 55, score = 2 }, -- Winter Veil Cookie
+    [5525] = { kind = "food", lvl = 1, ilvl = 10, score = 2 }, -- Boiled Clams
     [6290] = { kind = "food", lvl = 1, ilvl = 10, score = 3 }, -- Brilliant Smallfish
     [7807] = { kind = "food", lvl = 1, ilvl = 5, score = 2 }, -- Candy Bar
     [7808] = { kind = "food", lvl = 1, ilvl = 5, score = 2 }, -- Chocolate Square
@@ -41,6 +42,7 @@ ns.items = {
     [287973] = { kind = "food", lvl = 1, ilvl = 45, score = 3 }, -- Tender Wolf Steak
     [250080] = { kind = "food", lvl = 5, ilvl = 15, score = 2 }, -- Breakfast Omelette
     [12213] = { kind = "food", lvl = 5, ilvl = 15, score = 2 }, -- Carrion Surprise
+    [5526] = { kind = "food", lvl = 5, ilvl = 15, score = 2 }, -- Clam Chowder
     [2684] = { kind = "food", lvl = 5, ilvl = 15, score = 3 }, -- Coyote Steak
     [2683] = { kind = "food", lvl = 5, ilvl = 15, score = 1 }, -- Crab Cake
     [5479] = { kind = "food", lvl = 5, ilvl = 15, score = 2 }, -- Crispy Lizard Tail
@@ -83,8 +85,10 @@ ns.items = {
     [18254] = { kind = "food", lvl = 35, ilvl = 45, score = 1 }, -- Runn Tum Tuber Surprise
     [17222] = { kind = "food", lvl = 35, ilvl = 45, score = 2 }, -- Spider Sausage
     [18045] = { kind = "food", lvl = 35, ilvl = 45, score = 3 }, -- Tender Wolf Steak
+    [16766] = { kind = "food", lvl = 35, ilvl = 45, score = 2 }, -- Undermine Clam Chowder
     [16971] = { kind = "food", lvl = 40, ilvl = 45, score = 2 }, -- Clamlette Surprise
     [250067] = { kind = "food", lvl = 45, ilvl = 55, score = 1 }, -- Bat Hachee
+    [250081] = { kind = "food", lvl = 45, ilvl = 55, score = 2 }, -- Clam Linguine
     [21023] = { kind = "food", lvl = 45, ilvl = 55, score = 2 }, -- Dirge's Kickin' Chimaerok Chops
     [250069] = { kind = "food", lvl = 45, ilvl = 55, score = 3 }, -- Flank au Poivre
     [13934] = { kind = "food", lvl = 45, ilvl = 55, score = 3 }, -- Mightfish Steak
@@ -124,14 +128,12 @@ ns.items = {
     [5997] = { kind = "scroll", sub = "elixir", stats = { armor = 50 }, lvl = 1, ilvl = 5, spell = 673 }, -- Elixir of Minor Defense
     [2454] = { kind = "scroll", sub = "elixir", stats = { strength = 4 }, lvl = 1, ilvl = 5, spell = 2367 }, -- Elixir of Minor Strength
     [3013] = { kind = "scroll", sub = "scroll", stats = { armor = 60 }, lvl = 1, ilvl = 10, spell = 8091 }, -- Scroll of Protection
-    [1181] = { kind = "scroll", sub = "scroll", stats = { spirit = 3 }, lvl = 1, ilvl = 10, spell = 8112 }, -- Scroll of Spirit
     [2458] = { kind = "scroll", sub = "elixir", stats = { stamina = 3 }, lvl = 2, ilvl = 12, spell = 2378 }, -- Elixir of Minor Fortitude
     [955] = { kind = "scroll", sub = "scroll", stats = { intellect = 4 }, lvl = 5, ilvl = 15, spell = 8096 }, -- Scroll of Intellect
     [1180] = { kind = "scroll", sub = "scroll", stats = { stamina = 4 }, lvl = 5, ilvl = 15, spell = 8099 }, -- Scroll of Stamina
     [3383] = { kind = "scroll", sub = "elixir", stats = { intellect = 3 }, lvl = 10, ilvl = 20, spell = 3166 }, -- Elixir of Wisdom
     [954] = { kind = "scroll", sub = "scroll", stats = { strength = 5 }, lvl = 10, ilvl = 20, spell = 8118 }, -- Scroll of Strength
     [1478] = { kind = "scroll", sub = "scroll", stats = { armor = 120 }, lvl = 15, ilvl = 25, spell = 8094 }, -- Scroll of Protection II
-    [1712] = { kind = "scroll", sub = "scroll", stats = { spirit = 7 }, lvl = 15, ilvl = 25, spell = 8113 }, -- Scroll of Spirit II
     [3389] = { kind = "scroll", sub = "elixir", stats = { armor = 150 }, lvl = 16, ilvl = 26, spell = 3220 }, -- Elixir of Lesser Defense
     [3391] = { kind = "scroll", sub = "elixir", stats = { strength = 8 }, lvl = 20, ilvl = 30, spell = 3164 }, -- Elixir of Ogre Strength
     [2290] = { kind = "scroll", sub = "scroll", stats = { intellect = 8 }, lvl = 20, ilvl = 30, spell = 8097 }, -- Scroll of Intellect II
@@ -141,7 +143,6 @@ ns.items = {
     [2289] = { kind = "scroll", sub = "scroll", stats = { strength = 9 }, lvl = 25, ilvl = 35, spell = 8119 }, -- Scroll of Strength II
     [8951] = { kind = "scroll", sub = "elixir", stats = { armor = 250 }, lvl = 29, ilvl = 39, spell = 11349 }, -- Elixir of Defense
     [4421] = { kind = "scroll", sub = "scroll", stats = { armor = 180 }, lvl = 30, ilvl = 40, spell = 8095 }, -- Scroll of Protection III
-    [4424] = { kind = "scroll", sub = "scroll", stats = { spirit = 11 }, lvl = 30, ilvl = 40, spell = 8114 }, -- Scroll of Spirit III
     [4419] = { kind = "scroll", sub = "scroll", stats = { intellect = 12 }, lvl = 35, ilvl = 45, spell = 8098 }, -- Scroll of Intellect III
     [4422] = { kind = "scroll", sub = "scroll", stats = { stamina = 12 }, lvl = 35, ilvl = 45, spell = 8101 }, -- Scroll of Stamina III
     [9179] = { kind = "scroll", sub = "elixir", stats = { intellect = 25 }, lvl = 37, ilvl = 47, spell = 11396 }, -- Elixir of Greater Intellect
@@ -153,7 +154,6 @@ ns.items = {
     [250354] = { kind = "scroll", sub = "elixir", stats = { intellect = 10 }, lvl = 45, ilvl = 45, spell = 1250989 }, -- Elixir of Intellect
     [250349] = { kind = "scroll", sub = "elixir", stats = { strength = 10 }, lvl = 45, ilvl = 45, spell = 1250984 }, -- Elixir of Strength
     [10305] = { kind = "scroll", sub = "scroll", stats = { armor = 240 }, lvl = 45, ilvl = 55, spell = 12175 }, -- Scroll of Protection IV
-    [10306] = { kind = "scroll", sub = "scroll", stats = { spirit = 15 }, lvl = 45, ilvl = 55, spell = 12177 }, -- Scroll of Spirit IV
     [9206] = { kind = "scroll", sub = "elixir", stats = { strength = 25 }, lvl = 48, ilvl = 48, spell = 11405 }, -- Elixir of Greater Strength
     [10308] = { kind = "scroll", sub = "scroll", stats = { intellect = 16 }, lvl = 50, ilvl = 60, spell = 12176 }, -- Scroll of Intellect IV
     [10307] = { kind = "scroll", sub = "scroll", stats = { stamina = 16 }, lvl = 50, ilvl = 60, spell = 12178 }, -- Scroll of Stamina IV
@@ -162,6 +162,10 @@ ns.items = {
     [250337] = { kind = "scroll", sub = "elixir", stats = { intellect = 25 }, lvl = 55, ilvl = 55, spell = 1250940 }, -- Elixir of the Owl
     [250329] = { kind = "scroll", sub = "elixir", stats = { armor = 500, stamina = 40 }, lvl = 55, ilvl = 55, spell = 1250920 }, -- Elixir of the Phalanx
     [10310] = { kind = "scroll", sub = "scroll", stats = { strength = 17 }, lvl = 55, ilvl = 65, spell = 12179 }, -- Scroll of Strength IV
+    [1181] = { kind = "scroll", sub = "scroll", stats = { spirit = 3 }, lvl = 1, ilvl = 10, spell = 8112 }, -- Scroll of Spirit
+    [1712] = { kind = "scroll", sub = "scroll", stats = { spirit = 7 }, lvl = 15, ilvl = 25, spell = 8113 }, -- Scroll of Spirit II
+    [4424] = { kind = "scroll", sub = "scroll", stats = { spirit = 11 }, lvl = 30, ilvl = 40, spell = 8114 }, -- Scroll of Spirit III
+    [10306] = { kind = "scroll", sub = "scroll", stats = { spirit = 15 }, lvl = 45, ilvl = 55, spell = 12177 }, -- Scroll of Spirit IV
     -- stone
     [287980] = { kind = "stone", sub = "sharp", lvl = 1, ilvl = 60 }, -- Elemental Sharpening Stone
     [2862] = { kind = "stone", sub = "sharp", lvl = 1, ilvl = 5 }, -- Rough Sharpening Stone

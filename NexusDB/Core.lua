@@ -8,7 +8,7 @@
 local ADDON, ns = ...
 
 local DB = { VERSION = 3 } -- goes up when a function changes; an addon checks it at login
-local DATE, GAME = "2026-12-21", "1.60.1.71542" -- of the data: day, and the game version it comes from
+local DATE, GAME = "2026-12-22", "1.60.1.71542" -- of the data: day, and the game version it comes from
 NexusDB_AW_API = DB
 ns.DB = DB
 

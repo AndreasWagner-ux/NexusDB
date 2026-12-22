@@ -1,5 +1,21 @@
 # Changelog
 
+## Version 0.1.3
+
+New data from ForeverDB.net (game version 1.60.1.71542). No new folder: a /reload is enough.
+
+### English
+
+- **Vendors:** now from game version 1.60.1.71542 (was 1.60.1.71346). 2 new vendors (Whulwert Copperpinch in Thunder Bluff, Nelanna Keeneye in Winterspring), 68 new items at 11 vendors (mostly Feast of Winter Veil), 10 vendors with a corrected position. 21 more vendors are known to repair or not to repair, from visits in the game.
+- **Items:** now from game version 1.60.1.71542 (was 1.60.1.70959). 4 clam dishes now count as Well Fed food: Boiled Clams, Clam Chowder, Undermine Clam Chowder and Clam Linguine.
+- **Professions:** checked against the newest data, nothing changed.
+
+### Deutsch
+
+- **Händler:** jetzt aus Spielversion 1.60.1.71542 (vorher 1.60.1.71346). 2 neue Händler (Whulwert Copperpinch in Donnerfels, Nelanna Keeneye in Winterquell), 68 neue Waren bei 11 Händlern (meist Winterhauchfest), 10 Händler mit berichtigtem Standort. Bei 21 weiteren Händlern ist aus Besuchen im Spiel bekannt, ob sie reparieren.
+- **Gegenstände:** jetzt aus Spielversion 1.60.1.71542 (vorher 1.60.1.70959). 4 Muschelgerichte zählen jetzt als Essen mit "Satt": Gekochte Muscheln, Muschelsuppe, Undermine-Muschelsuppe und Muschellinguine.
+- **Berufe:** mit den neuesten Daten abgeglichen, keine Änderungen.
+
 ## Version 0.1.2
 
 A new folder (`NexusDB_Items`): restart the game once, a /reload is not enough.
