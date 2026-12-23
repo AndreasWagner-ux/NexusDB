@@ -2,7 +2,23 @@
 
 Shared game data for WoW Forever addons by Andreas Wagner.
 
-NexusDB has no window and nothing to set up. It is installed together with the addons that use it and loads its data only when one of them asks for it. It also remembers what you saw at trainers and vendors, for all your characters.
+NexusDB does nothing on its own: it is the database behind the addons below, and they do not run without it. Install it once and it serves all of them.
+
+## Addons that use NexusDB
+
+| Addon | What it does |
+|---|---|
+| [Fieldkit](https://github.com/AndreasWagner-ux/FieldKit) | Professions: what to craft and learn next, a workbench with prices, a gathering list, vendors and trainers with a direction arrow, and which gear you can make for your own characters |
+| [Where to Train?](https://github.com/AndreasWagner-ux/WhereToTrain) | What your class and your professions can learn, what it costs and where the nearest trainer or weapon master stands, class quests included |
+| [Squared Away](https://github.com/AndreasWagner-ux/SquaredAway) | Arcs and icons around your character that show whether you are ready for the next fight: buffs, food, weapon, potions, class abilities |
+
+## Installation
+
+1. Download `NexusDB-x.y.z.zip` from the [releases](https://github.com/AndreasWagner-ux/NexusDB/releases).
+2. Copy all folders in it to `World of Warcraft\_forever_\Interface\AddOns\`.
+3. Restart the game.
+
+NexusDB has no window and nothing to set up. It loads its data only when one of the addons asks for it. It also remembers what you saw at trainers and vendors, for all your characters.
 
 It is made for these addons only. Its functions may change at any time, so please do not build on it.
 
@@ -15,8 +31,6 @@ It is made for these addons only. Its functions may change at any time, so pleas
 | `NexusDB_Vendors` | vendors and what they sell, anvils, forges, cooking fires |
 | `NexusDB_Classes` | class spells, class trainers, quests that lead to spells |
 | `NexusDB_Items` | food, armor kits, stat elixirs and scrolls, stones, ammo, bandages, potions |
-
-All folders belong into `World of Warcraft\_forever_\Interface\AddOns\`.
 
 ## Credits
 

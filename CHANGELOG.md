@@ -1,5 +1,19 @@
 # Changelog
 
+## Version 0.1.4
+
+Vendor data seen in the game. No new folder: a /reload is enough. NexusDB is now a separate download: the zips of Fieldkit, Where to Train? and Squared Away no longer contain it.
+
+### English
+
+- **Vendors:** 13 more vendors are known to repair or not to repair, from visits in the game (Darkshore, Redridge Mountains, Duskwood).
+- **Price corrected:** the Small Shot Pouch costs 1 silver, not 10 (9 vendors).
+
+### Deutsch
+
+- **Händler:** Bei 13 weiteren Händlern ist aus Besuchen im Spiel bekannt, ob sie reparieren (Dunkelküste, Rotkammgebirge, Dämmerwald).
+- **Preis berichtigt:** Der Kleine Geschossbeutel kostet 1 Silber, nicht 10 (9 Händler).
+
 ## Version 0.1.3
 
 New data from ForeverDB.net (game version 1.60.1.71542). No new folder: a /reload is enough.
