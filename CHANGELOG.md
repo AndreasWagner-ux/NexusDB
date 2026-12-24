@@ -1,5 +1,17 @@
 # Changelog
 
+## Version 0.1.5
+
+A new file: restart the game once, a /reload is not enough.
+
+### English
+
+- **Favor prices:** 322 prices of the profession vendors in Redridge Mountains, who take Favor instead of gold, read in the game. Fieldkit 0.6.15 shows them. For the vendors in the Barrens the same prices are assumed, they have not been checked yet.
+
+### Deutsch
+
+- **Preise in Händlergunst:** 322 Preise der Berufshändler im Rotkammgebirge, die Händlergunst statt Gold nehmen, im Spiel abgelesen. Fieldkit 0.6.15 zeigt sie an. Für die Händler im Brachland gelten dieselben Preise als Annahme, geprüft sind sie dort noch nicht.
+
 ## Version 0.1.4
 
 Vendor data seen in the game. No new folder: a /reload is enough. NexusDB is now a separate download: the zips of Fieldkit, Where to Train? and Squared Away no longer contain it.

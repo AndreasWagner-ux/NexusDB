@@ -13,5 +13,8 @@ function DB.Vendors()
     return P.npcs or {}, P.stock or {}, P.names or {}
 end
 
+-- { [item] = price in Favor }, for what the profession vendors in Redridge and the Barrens sell
+function DB.FavorPrices() return ns.Part("Vendors").favor or {} end
+
 -- kind = "anvil", "forge" or "fire": { continent, world x, world y, ... }
 function DB.Stations(kind) return (ns.Part("Vendors").stations or {})[kind] or {} end

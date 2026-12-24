@@ -28,7 +28,7 @@ It is made for these addons only. Its functions may change at any time, so pleas
 |---|---|
 | `NexusDB` | the interface and the shared memory |
 | `NexusDB_Professions` | recipes, ranks, profession trainers, who sells or drops recipes |
-| `NexusDB_Vendors` | vendors and what they sell, anvils, forges, cooking fires |
+| `NexusDB_Vendors` | vendors and what they sell, prices in Favor, anvils, forges, cooking fires |
 | `NexusDB_Classes` | class spells, class trainers, quests that lead to spells |
 | `NexusDB_Items` | food, armor kits, stat elixirs and scrolls, stones, ammo, bandages, potions |
 

@@ -5,7 +5,7 @@
 ## Category: Nexus - Addons for work and play
 ## IconTexture: Interface\Icons\INV_Misc_Gem_Diamond_02
 ## Group: NexusDB
-## Version: 0.1.4
+## Version: 0.1.5
 ## Dependencies: NexusDB
 ## LoadOnDemand: 1
 ## X-License: GPL-3.0-or-later
@@ -13,4 +13,5 @@
 
 Vendors.lua
 Stations.lua
+Favor.lua
 Register.lua
