@@ -1,5 +1,29 @@
 # Changelog
 
+## Version 0.1.6
+
+25 December 2026 / 25. Dezember 2026
+
+A new folder, `NexusDB_World`: copy all folders and restart the game once, a /reload is not enough.
+
+### English
+
+- **Animals to skin:** about 420 kinds of animals with level, model and what they leave when skinned, and about 15,000 places where they stand.
+- **Herbs and ore:** about 23,000 places.
+- **Drops of normal enemies:** the best places for 126 materials, such as cloth and cooking ingredients, with the kind of enemy, level and chance. Clam meat knows which clam it is in.
+- Fieldkit 0.6.16 uses all of this for its hunting map, and its herb and ore arrow no longer needs GatherMate2.
+- The data comes from the CMaNGOS Classic DB (GPL-3.0). Places and chances are those of Classic: the new zones of Forever are not in it, and single places can differ.
+- The new folder is loaded only when an addon asks for it.
+
+### Deutsch
+
+- **Tiere zum Kürschnern:** rund 420 Tierarten mit Stufe, Modell und dem, was sie beim Kürschnern lassen, dazu rund 15.000 Standorte.
+- **Kräuter und Erz:** rund 23.000 Fundstellen.
+- **Beute normaler Gegner:** die besten Orte für 126 Materialien, zum Beispiel Stoffe und Kochzutaten, mit Gegnerart, Stufe und Chance. Bei Muschelfleisch ist bekannt, in welcher Muschel es steckt.
+- Fieldkit 0.6.16 nutzt das alles für seine Jagdkarte, und sein Kräuter- und Erz-Richtungspfeil braucht GatherMate2 nicht mehr.
+- Die Daten stammen aus der CMaNGOS Classic DB (GPL-3.0). Orte und Chancen sind die aus Classic: Die neuen Gebiete von Forever fehlen, und einzelne Stellen können abweichen.
+- Der neue Ordner wird nur geladen, wenn ein Addon ihn braucht.
+
 ## Version 0.1.5
 
 A new file: restart the game once, a /reload is not enough.
