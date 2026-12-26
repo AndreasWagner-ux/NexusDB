@@ -1,5 +1,23 @@
 # Changelog
 
+## Version 0.1.7
+
+26 December 2026 / 26. Dezember 2026
+
+No new files: a /reload is enough.
+
+### English
+
+- **Corrected skills for 32 recipes,** as the trainers in the game ask for them: 21 in Blacksmithing, most of them 25 points earlier than before, and others in Tailoring, Mining, Leatherworking, Skinning and Cooking.
+- **Repairs or not:** now known for 33 more vendors, seen in the game.
+
+### Deutsch
+
+Keine neuen Dateien: ein /reload reicht.
+
+- **Berichtigte Skillwerte bei 32 Rezepten,** so wie die Lehrer im Spiel sie verlangen: 21 davon in der Schmiedekunst, die meisten 25 Punkte früher als bisher, dazu einige in Schneiderei, Bergbau, Lederverarbeitung, Kürschnerei und Kochkunst.
+- **Repariert oder nicht:** jetzt bei 33 weiteren Händlern bekannt, im Spiel nachgesehen.
+
 ## Version 0.1.6
 
 25 December 2026 / 25. Dezember 2026
