@@ -28,7 +28,7 @@ It is made for these addons only. Its functions may change at any time, so pleas
 |---|---|
 | `NexusDB` | the interface and the shared memory |
 | `NexusDB_Professions` | recipes, ranks, profession trainers, who sells or drops recipes |
-| `NexusDB_Vendors` | vendors and what they sell, prices in Favor, anvils, forges, cooking fires |
+| `NexusDB_Vendors` | vendors and what they sell, prices in Favor, anvils, forges, cooking fires, mailboxes, auction houses |
 | `NexusDB_Classes` | class spells, class trainers, quests that lead to spells |
 | `NexusDB_World` | where animals to skin, herbs and ore are, and where enemies drop cloth, cooking ingredients and other materials |
 | `NexusDB_Items` | food, armor kits, stat elixirs and scrolls, stones, ammo, bandages, potions |
@@ -38,7 +38,7 @@ It is made for these addons only. Its functions may change at any time, so pleas
 - Professions: data from [ForeverDB.net](https://foreverdb.net), partly Classic data from [CMaNGOS Classic DB](https://github.com/cmangos/classic-db) (GPL-3.0)
 - Vendors: data from [ForeverDB.net](https://foreverdb.net)
 - Items: data from [ForeverDB.net](https://foreverdb.net); bandages and potions: Classic values
-- Anvils, forges and cooking fires: [CMaNGOS Classic DB](https://github.com/cmangos/classic-db) (GPL-3.0)
+- Anvils, forges, cooking fires, mailboxes and auction houses: [CMaNGOS Classic DB](https://github.com/cmangos/classic-db) (GPL-3.0)
 - Animals, herbs, ore and drops: [CMaNGOS Classic DB](https://github.com/cmangos/classic-db) (GPL-3.0), Classic places and chances; map borders for the conversion from [QuestieDB](https://github.com/Questie/QuestieDB)
 - Class spells: [What's Training?](https://www.curseforge.com/wow/addons/whats-training) by Sveng (MIT License, see `NexusDB_Classes/LICENSE-WhatsTraining.txt`)
 - Quests and class trainers: [QuestieDB](https://github.com/Questie/QuestieDB) (GPLv3)

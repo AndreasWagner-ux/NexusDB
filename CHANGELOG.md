@@ -1,5 +1,23 @@
 # Changelog
 
+## Version 0.1.8
+
+27 December 2026 / 27. Dezember 2026
+
+No new files: a /reload is enough.
+
+### English
+
+- **Mailboxes and auction houses:** 56 mailboxes and 20 auctioneers with their places, for the Alliance, the Horde or both. Fieldkit 0.6.18 shows the way to the nearest one.
+- The places come from the CMaNGOS Classic DB (GPL-3.0): the new zones of Forever are not in it. New ones are remembered when you open them with Fieldkit.
+
+### Deutsch
+
+Keine neuen Dateien: ein /reload reicht.
+
+- **Briefkästen und Auktionshäuser:** 56 Briefkästen und 20 Auktionatoren mit ihren Standorten, für Allianz, Horde oder beide. Fieldkit 0.6.18 zeigt den Weg zum nächsten.
+- Die Standorte stammen aus der CMaNGOS Classic DB (GPL-3.0): Die neuen Gebiete von Forever fehlen darin. Neue werden gemerkt, sobald du sie mit Fieldkit öffnest.
+
 ## Version 0.1.7
 
 26 December 2026 / 26. Dezember 2026
