@@ -1,5 +1,23 @@
 # Changelog
 
+## Version 0.1.9
+
+28 December 2026 / 28. Dezember 2026
+
+No new files: a /reload is enough.
+
+### English
+
+- **Three more mailboxes** of the Alliance, two in Stormwind and one in Darnassus, and **an anvil and a forge** in Stormwind, all seen in the game.
+- **Repairs or not:** now known for 5 more vendors. Avette Fellwood, Naram Longclaw and Mythidan repair, Lamar Veisilli and Elynna do not.
+
+### Deutsch
+
+Keine neuen Dateien: ein /reload reicht.
+
+- **Drei weitere Briefkästen** der Allianz, zwei in Sturmwind und einer in Darnassus, dazu **ein Amboss und eine Schmiede** in Sturmwind, alle im Spiel gesehen.
+- **Repariert oder nicht:** jetzt für 5 weitere Händler bekannt. Avette Fellwood, Naram Longclaw und Mythidan reparieren, Lamar Veisilli und Elynna nicht.
+
 ## Version 0.1.8
 
 27 December 2026 / 27. Dezember 2026
