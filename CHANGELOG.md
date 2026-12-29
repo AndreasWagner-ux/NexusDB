@@ -1,5 +1,23 @@
 # Changelog
 
+## Version 0.1.10
+
+29 December 2026 / 29. Dezember 2026
+
+No new files: a /reload is enough.
+
+### English
+
+- **Repairs or not:** now known for 6 more vendors. Kara Adams and Ardwyn Cailen repair, Neal Allen, Lindea Rabonne, Stuart Fleming and Dalmond do not.
+- **Skill confirmed at the trainer** for 19 recipes (11 Blacksmithing, 8 Mining). The values were already right, now they count as seen in Forever.
+
+### Deutsch
+
+Keine neuen Dateien: ein /reload reicht.
+
+- **Repariert oder nicht:** jetzt für 6 weitere Händler bekannt. Kara Adams und Ardwyn Cailen reparieren, Neal Allen, Lindea Rabonne, Stuart Fleming und Dalmond nicht.
+- **Skill beim Lehrer bestätigt** für 19 Rezepte (11 Schmiedekunst, 8 Bergbau). Die Werte stimmten schon, jetzt gelten sie als in Forever gesehen.
+
 ## Version 0.1.9
 
 28 December 2026 / 28. Dezember 2026
