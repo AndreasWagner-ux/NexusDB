@@ -1,5 +1,23 @@
 # Changelog
 
+## Version 0.1.11
+
+30 December 2026 / 30. Dezember 2026
+
+No new files: a /reload is enough.
+
+### English
+
+- **One more mailbox** in Stormwind, seen in the game.
+- **Repairs or not:** now known for 5 more vendors. Bernard Brubaker repairs, Clyde Ranthal, Franklin Hamar, Kelsey Fargo and the Captured Servant of Azora do not.
+
+### Deutsch
+
+Keine neuen Dateien: ein /reload reicht.
+
+- **Ein weiterer Briefkasten** in Sturmwind, im Spiel gesehen.
+- **Repariert oder nicht:** jetzt für 5 weitere Händler bekannt. Bernard Brubaker repariert, Clyde Ranthal, Franklin Hamar, Kelsey Fargo und der Gefangene Diener von Azora nicht.
+
 ## Version 0.1.10
 
 29 December 2026 / 29. Dezember 2026
