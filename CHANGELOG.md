@@ -1,5 +1,21 @@
 # Changelog
 
+## Version 0.1.12
+
+31 December 2026 / 31. Dezember 2026
+
+No new files: a /reload is enough.
+
+### English
+
+- **Repairs or not:** now known for 3 more vendors in Elwynn Forest. Morley Eberlein repairs, Sergeant De Vries and Cylina Darkheart do not.
+
+### Deutsch
+
+Keine neuen Dateien: ein /reload reicht.
+
+- **Repariert oder nicht:** jetzt für 3 weitere Händler im Wald von Elwynn bekannt. Morley Eberlein repariert, Sergeant De Vries und Cylina Darkheart nicht.
+
 ## Version 0.1.11
 
 30 December 2026 / 30. Dezember 2026
