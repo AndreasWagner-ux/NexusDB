@@ -1,5 +1,23 @@
 # Changelog
 
+## Version 0.1.13
+
+1 January 2027 / 1. Januar 2027
+
+No new files: a /reload is enough.
+
+### English
+
+- **Repairs or not:** now known for 5 more vendors in Stormwind. Lina Stover and Frederick Stover repair. Keldric Boucher, Kyra Boucher and Spackle Thornberry do not.
+- SpellButler (formerly SpellRankUp) now uses NexusDB too.
+
+### Deutsch
+
+Keine neuen Dateien: ein /reload reicht.
+
+- **Repariert oder nicht:** jetzt für 5 weitere Händler in Sturmwind bekannt. Lina Stover und Frederick Stover reparieren. Keldric Boucher, Kyra Boucher und Spackle Thornberry nicht.
+- Auch SpellButler (vorher SpellRankUp) nutzt jetzt NexusDB.
+
 ## Version 0.1.12
 
 31 December 2026 / 31. Dezember 2026

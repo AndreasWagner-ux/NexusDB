@@ -12,6 +12,7 @@ NexusDB does nothing on its own: it is the database behind the addons below, and
 | [Where to Train?](https://github.com/AndreasWagner-ux/WhereToTrain) | What your class and your professions can learn, what it costs and where the nearest trainer or weapon master stands, class quests included |
 | [Squared Away](https://github.com/AndreasWagner-ux/SquaredAway) | Arcs and icons around your character that show whether you are ready for the next fight: buffs, food, weapon, potions, class abilities |
 | [Clean Sweep](https://github.com/AndreasWagner-ux/CleanSweep) | Leads you through every quest of a zone before you move on, with a direction arrow; so far for humans |
+| [SpellButler](https://github.com/AndreasWagner-ux/SpellButler) | Keeps your action bars up to date: spell ranks, new spells, potions, bandages, food and drink |
 
 ## Installation
 
