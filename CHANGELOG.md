@@ -1,5 +1,31 @@
 # Changelog
 
+## Version 0.1.14
+
+2 January 2027 / 2. Januar 2027
+
+No new files: a /reload is enough. Data from ForeverDB.net for game build 1.60.1.71619.
+
+### English
+
+- **Where recipes come from:** now known for 73 recipes that had no source before: 53 drop, 12 are sold by vendors, 8 come from quests. 12 more recipes from vendors can also drop.
+- **Skill to learn:** 35 recipes now have the skill seen in Forever, most of them 20 to 25 points lower than before (for example Green Iron Leggings: 130 instead of 155).
+- **Trainers:** more trainers listed for many recipes, prices of 7 leatherworking recipes corrected.
+- **Vendors:** 4 new vendors and 154 new goods, among them 12 leatherworking patterns from Aendel Windspear in Silithus. New places for vendors that moved.
+- The Small Shot Pouch costs 10 silver instead of 1 silver.
+- One more mailbox in Stormwind.
+
+### Deutsch
+
+Keine neuen Dateien: ein /reload reicht. Daten von ForeverDB.net für den Spielstand 1.60.1.71619.
+
+- **Woher Rezepte kommen:** jetzt für 73 Rezepte bekannt, bei denen bisher nichts stand: 53 sind Beute, 12 verkaufen Händler, 8 kommen aus Quests. 12 weitere Rezepte vom Händler gibt es auch als Beute.
+- **Skill zum Lernen:** 35 Rezepte haben jetzt den in Forever gesehenen Wert, die meisten 20 bis 25 Punkte niedriger als vorher (zum Beispiel Grüne Eisengamaschen: 130 statt 155).
+- **Lehrer:** mehr Lehrer bei vielen Rezepten, Preise von 7 Rezepten der Lederverarbeitung berichtigt.
+- **Händler:** 4 neue Händler und 154 neue Waren, darunter 12 Muster für Lederverarbeitung von Aendel Windspear in Silithus. Neue Standorte für Händler, die umgezogen sind.
+- Der Kleine Geschossbeutel kostet 10 Silber statt 1 Silber.
+- Ein weiterer Briefkasten in Sturmwind.
+
 ## Version 0.1.13
 
 1 January 2027 / 1. Januar 2027
