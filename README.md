@@ -8,7 +8,7 @@ NexusDB does nothing on its own: it is the database behind the addons below, and
 
 | Addon | What it does |
 |---|---|
-| [Fieldkit](https://github.com/AndreasWagner-ux/FieldKit) | Professions: what to craft and learn next, a workbench with prices, a gathering list, vendors and trainers with a direction arrow, and which gear you can make for your own characters |
+| [CraftButler](https://github.com/AndreasWagner-ux/CraftButler) | Professions: what to craft and learn next, a workbench with prices, a gathering list, vendors and trainers with a direction arrow, and which gear you can make for your own characters |
 | [Where to Train?](https://github.com/AndreasWagner-ux/WhereToTrain) | What your class and your professions can learn, what it costs and where the nearest trainer or weapon master stands, class quests included |
 | [Squared Away](https://github.com/AndreasWagner-ux/SquaredAway) | Arcs and icons around your character that show whether you are ready for the next fight: buffs, food, weapon, potions, class abilities |
 | [Clean Sweep](https://github.com/AndreasWagner-ux/CleanSweep) | Leads you through every quest of a zone before you move on, with a direction arrow; so far for humans |
